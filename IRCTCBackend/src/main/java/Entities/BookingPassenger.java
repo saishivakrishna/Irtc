@@ -19,6 +19,11 @@ public class BookingPassenger {
     @JoinColumn(name = "booking_id")
     private Booking booking;
 
+	public void setBooking(Booking savedBooking) {
+		// TODO Auto-generated method stub
+		
+	}
+
     // getters and setters
 }
 
