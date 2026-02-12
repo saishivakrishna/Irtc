@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-export const Register = () => {
+ const Register = () => {
   const [formData, setFormData] = useState({ name: "", email: "", password: "" });
   const [message, setMessage] = useState("");
 
@@ -49,3 +49,4 @@ export const Register = () => {
     </div>
   );
 };
+export default Register;

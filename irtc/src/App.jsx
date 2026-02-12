@@ -16,7 +16,7 @@ import Logins from "./components/Logins";
 
 const App = () => {
   return (
-    <Router>
+    
       <Routes>
         <Route path="/" element={<Logins />} />
         <Route path="/register" element={<Register />} />
@@ -27,7 +27,7 @@ const App = () => {
         <Route path="/booking" element={<Booking />} />
         <Route path="/confirmation" element={<Confirmation />} />
       </Routes>
-    </Router>
+    
   );
 };
 
